@@ -1,0 +1,17 @@
+{
+  "name": "NFL Universe Simulator",
+  "short_name": "NFL Universe",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101c32",
+  "description": "A custom 32-team football league and season simulator.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
